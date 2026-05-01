@@ -1,0 +1,24 @@
+[paths]
+processed_dirs = ["D:/vidprocess/processed"]
+video_dir = "D:/vidprocess/need delete"
+thumbnail_dir = "D:/vidprocess/thumb"
+hash_archive_dir = "D:/vidprocess/hash"
+need_delete_dir = "D:/vidprocess/need_delete"
+need_cut_dir = "D:/vidprocess/need_cut_splendid"
+error_dir = "D:/vidprocess/errorfile"
+
+[database]
+json_path = "data/media_records.json"
+
+[mysql]
+host = "localhost"
+port = 3306
+user = "root"
+password = "root"
+database = "media"
+
+[frame_hash]
+fps = 10
+batch_size = 100
+worker_count = 4
+delete_thumbnails_after_save = true
